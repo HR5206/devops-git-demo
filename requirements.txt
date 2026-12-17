@@ -1,0 +1,4 @@
+# No external dependencies required for this demo project
+# Add packages here when needed, for example:
+# flask==3.0.0
+# requests==2.31.0
